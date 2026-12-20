@@ -1,7 +1,7 @@
 # API-Manual-Testing-Final-Assessment
 End-to-end Manual API Testing project using Postman, covering functional and security testing.
 
-# API Manual Testing – Final Assessment
+# API Manual Testing
 
 ## Project Overview
 This project demonstrates end-to-end Manual API Testing using Postman. It covers API functionality, request and response validation, input validation, authentication, authorization, and selected security scenarios.
