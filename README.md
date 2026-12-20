@@ -68,7 +68,6 @@ A total of 12 unique defect findings were documented across functional and secur
 - Negative Test Cases
 - Security Test Cases
 - Test Execution Summary
-- Failed Test Cases
 - Final Execution Report
 - Defect Report
 - Test Completion Report
